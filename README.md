@@ -39,16 +39,6 @@ Developer from Türkiye focused on building modern web applications, software pr
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1emircanturan&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=1emircanturan&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" />
-</p>
-
-### Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=1emircanturan&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" width="100%" />
-</p>
-
 ---
 
 <p align="center">
