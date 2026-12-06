@@ -1,46 +1,26 @@
-<h1 align="center">Hi, I'm Emir Can TURAN</h1>
+# Emir Can
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+Digital+Experiences;Learning%2C+Creating%2C+Improving" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://x.com/1emircanturan">
-    <img src="https://img.shields.io/badge/X-0D1117?style=flat-square&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://instagram.com/1emircanturan">
-    <img src="https://img.shields.io/badge/Instagram-0D1117?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.youtube.com/@1emircanturan">
-    <img src="https://img.shields.io/badge/YouTube-0D1117?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-</p>
+**Software Developer** · Desktop, Networking & Web  
+[emircanturan.com](https://emircanturan.com) · [@peepDPI](https://github.com/peepDPI)
 
 ---
 
-### About
+Building lightweight, zero-telemetry desktop software and minimalist web interfaces with **Rust**, **Tauri**, **TypeScript**, **React**, and **Tailwind CSS**.
 
-Developer from Türkiye focused on building modern web applications, software products, and practical digital tools.
+### Featured Work
 
-- Working across the full stack with an emphasis on clean software architecture.
-- Shipping independent projects and experimenting with new technologies.
-- Driven by practical problem-solving and continuous iteration.
+| Project | Overview | Links |
+| :--- | :--- | :--- |
+| **[peepDPI](https://github.com/peepDPI/peepDPI-Turkey)** | Minimalist monochrome Windows DPI bypass, DNS speed benchmark, and Windows 11 DoH desktop utility tailored for Turkish ISPs. | [Website](https://peepdpi.com) · [Releases](https://github.com/peepDPI/peepDPI-Turkey/releases/latest) |
+| **[peepDPI Global](https://github.com/peepDPI/peepDPI-Global)** | Universal international edition featuring global DPI profiles, per-network rules, process watcher, smart failover, and encrypted DNS. | [Repository](https://github.com/peepDPI/peepDPI-Global) · [Releases](https://github.com/peepDPI/peepDPI-Global/releases/latest) |
 
-### Tech Stack
+### Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,nodejs,php,python,java,cpp,postgres,mysql,mongodb,sqlite,firebase,docker,nginx&theme=dark&perline=9" alt="Technologies and tools" />
-</p>
+- **Desktop:** `Rust` · `Tauri`
+- **Web & UI:** `TypeScript` · `React` · `Tailwind CSS`
 
-### GitHub Analytics
+### Principles
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=1emircanturan&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1emircanturan&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages" />
-</p>
-
----
-
-<p align="center">
-  <sub>Code. Create. Build. Repeat.</sub>
-</p>
+- **Minimal & Focused** — Clean monochrome interfaces with zero visual clutter.
+- **Zero Telemetry** — Local-first software that respects user privacy by default.
+- **Native Performance** — Small, fast binaries with minimal system overhead.
