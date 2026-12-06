@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=09090b&height=150&section=header&text=Emir%20Can&fontSize=42&fontColor=ffffff&fontAlignY=44&desc=Software%20Developer%20%C2%B7%20Desktop%2C%20Networking%20%26%20Web&descAlignY=68&descSize=15&descColor=a1a1aa&animation=fadeIn" alt="Emir Can — Software Developer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:09090b,50:18181b,100:09090b&height=150&section=header&text=Emir%20Can&fontSize=42&fontColor=ffffff&fontAlignY=44&desc=Software%20Developer%20%C2%B7%20Desktop%20%C2%B7%20Networking%20%C2%B7%20Web&descAlignY=68&descSize=15&animation=fadeIn" alt="Emir Can — Software Developer" width="100%" />
 </p>
 
 <p align="center">
