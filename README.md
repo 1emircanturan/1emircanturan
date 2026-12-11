@@ -11,42 +11,17 @@
 <p align="center">
   <a href="https://emircanturan.com"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://x.com/1emircanturan"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://github.com/peepDPI"><img src="https://img.shields.io/badge/PEEPDPI-000000?style=for-the-badge&logo=github&logoColor=white" alt="peepDPI" /></a>
 </p>
 
 <br/>
 
-<h3 align="center">PEEPDPI</h3>
-<p align="center"><sub>Minimal Windows DPI bypass, DNS speed benchmark and encrypted DNS. Built with Rust and Tauri.</sub></p>
+<h3 align="center">ABOUT</h3>
 
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/peepDPI/peepDPI-Turkey">
-        <img src="https://raw.githubusercontent.com/peepDPI/peepDPI-Turkey/main/docs/screenshots/dashboard-dark.png" alt="peepDPI Turkey" />
-      </a>
-      <br/><br/>
-      <b><a href="https://github.com/peepDPI/peepDPI-Turkey">TURKEY EDITION</a></b>
-      <br/>
-      <sub>DPI bypass, DNS benchmark and Windows 11 DoH setup, tuned for Turkish ISPs.</sub>
-      <br/><br/>
-      <a href="https://github.com/peepDPI/peepDPI-Turkey/releases/latest"><img src="https://img.shields.io/github/v/release/peepDPI/peepDPI-Turkey?style=flat-square&color=ffffff&labelColor=000000&label=RELEASE" alt="Release" /></a>
-      <a href="https://github.com/peepDPI/peepDPI-Turkey/releases"><img src="https://img.shields.io/github/downloads/peepDPI/peepDPI-Turkey/total?style=flat-square&color=ffffff&labelColor=000000&label=DOWNLOADS" alt="Downloads" /></a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/peepDPI/peepDPI-Global">
-        <img src="https://raw.githubusercontent.com/peepDPI/peepDPI-Global/main/docs/screenshots/adapter-dns-dark.png" alt="peepDPI Global" />
-      </a>
-      <br/><br/>
-      <b><a href="https://github.com/peepDPI/peepDPI-Global">GLOBAL EDITION</a></b>
-      <br/>
-      <sub>Global DPI profiles, per-network rules, process watcher, smart failover and encrypted DNS.</sub>
-      <br/><br/>
-      <a href="https://github.com/peepDPI/peepDPI-Global/releases/latest"><img src="https://img.shields.io/github/v/release/peepDPI/peepDPI-Global?style=flat-square&color=ffffff&labelColor=000000&label=RELEASE" alt="Release" /></a>
-      <a href="https://github.com/peepDPI/peepDPI-Global/releases"><img src="https://img.shields.io/github/downloads/peepDPI/peepDPI-Global/total?style=flat-square&color=ffffff&labelColor=000000&label=DOWNLOADS" alt="Downloads" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  Software developer from Türkiye.<br/>
+  I build lightweight desktop apps and clean, minimal web interfaces,<br/>
+  with a focus on networking, performance and privacy.
+</p>
 
 <br/>
 
